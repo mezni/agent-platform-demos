@@ -3,11 +3,10 @@ from __future__ import annotations
 import logging
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
-from typing import Literal
 
-from fastapi import FastAPI, Query, Request, Response, status
+from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, PlainTextResponse
+from fastapi.responses import JSONResponse
 from sqlalchemy.exc import IntegrityError
 
 from wasl.infrastructure.config import Settings, get_settings
@@ -15,7 +14,6 @@ from wasl.infrastructure.database.base import Base
 from wasl.infrastructure.database.seed import DEMO_EMAIL, seed_demo_data
 from wasl.infrastructure.database.session import create_engine, create_session_factory
 from wasl.infrastructure.external_services.event_dispatcher import build_default_dispatcher
-from wasl.infrastructure.storage.spec_exporter import SpecExporter
 from wasl.modules.identity.infrastructure import models as identity_models  # noqa: F401
 from wasl.modules.identity.infrastructure.security import (
     HmacTokenService,
