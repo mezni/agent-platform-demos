@@ -1,11 +1,11 @@
 from __future__ import annotations
 
-from enum import Enum
+from enum import StrEnum
 
 from wasl.shared.kernel.exceptions import DomainValidationError
 
 
-class MoSCoWPriority(str, Enum):
+class MoSCoWPriority(StrEnum):
     MUST = "Must"
     SHOULD = "Should"
     COULD = "Could"
@@ -23,7 +23,7 @@ class MoSCoWPriority(str, Enum):
         )
 
 
-class RequirementStatus(str, Enum):
+class RequirementStatus(StrEnum):
     DRAFT = "Draft"
     REVIEWED = "Reviewed"
     APPROVED = "Approved"
@@ -46,7 +46,7 @@ NEXT_STATUS: dict[RequirementStatus, RequirementStatus] = {
 }
 
 
-class RequirementCategory(str, Enum):
+class RequirementCategory(StrEnum):
     FUNCTIONAL = "Functional"
     NON_FUNCTIONAL = "Non-Functional"
     SECURITY = "Security"

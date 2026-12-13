@@ -3,12 +3,12 @@ from __future__ import annotations
 import re
 import unicodedata
 from dataclasses import dataclass
-from enum import Enum
+from enum import StrEnum
 
 from wasl.shared.kernel.exceptions import DomainValidationError
 
 
-class Archetype(str, Enum):
+class Archetype(StrEnum):
     GREENFIELD = "greenfield"
     MODERNIZATION = "modernization"
     INTEGRATION = "integration"

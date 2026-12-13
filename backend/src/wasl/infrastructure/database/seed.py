@@ -164,8 +164,8 @@ async def seed_demo_data(
                 category="Data & AI",
                 priority="Could",
                 story=(
-                    "As a reviewer, I want cited answers to protocol questions so that I can verify "
-                    "claims without reading every document."
+                    "As a reviewer, I want cited answers to protocol questions so that I can "
+                    "verify claims without reading every document."
                 ),
                 acceptance_criteria=["Every answer links to source passages"],
                 position=5,

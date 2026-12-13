@@ -2,14 +2,14 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from enum import Enum
+from enum import StrEnum
 
 from wasl.shared.kernel.exceptions import DomainValidationError
 
 _EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
-class Role(str, Enum):
+class Role(StrEnum):
     ARCHITECT = "architect"
     LEAD_ARCHITECT = "lead-architect"
     ADMIN = "admin"
