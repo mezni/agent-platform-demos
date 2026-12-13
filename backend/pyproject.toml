@@ -2,7 +2,7 @@
 name = "wasl-studio-backend"
 version = "0.1.0"
 description = "Wasl Studio — architecture specification and decision platform"
-readme = "../README.md"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
   "fastapi>=0.115.0",
