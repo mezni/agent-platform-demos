@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Packages
+__pycache__/
+*.egg-info/
+.dist/
+.build/
+
+# Virtual environments
+.venv
+env/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite3
+
+# UV lockfile (if not committed)
+uv.lock
+
+# Local config
+.env
+.env.local
